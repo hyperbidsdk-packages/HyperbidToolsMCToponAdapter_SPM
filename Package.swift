@@ -16,7 +16,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/hyperbidsdk-packages/HyperbidToolsMCSDK_SPM.git", from: "4.2.12"),
+        .package(url: "https://github.com/hyperbidsdk-packages/HyperbidToolsMCSDK_SPM.git", from: "4.3.0"),
         .package(url: "https://github.com/topon-packages/TPNiOS_SPM.git", exact: "6.5.86")
     ],
     targets: [
@@ -31,7 +31,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "HyperbidToolsMCToponAdapterBinary",
-            url: "https://topon-sdk-release.oss-cn-hangzhou.aliyuncs.com/MCSDK/iOS/v4.2.12/overseas/sdks/MCSDKToponAdapter-605.86.0.zip",
+            url: "https://topon-sdk-release.oss-cn-hangzhou.aliyuncs.com/MCSDK/iOS/v4.3.0/overseas/sdks/MCSDKToponAdapter-605.86.1.zip",
             checksum: "5891d2e75c9503f03c2535dff5c74ec1b21a11c9231fdac6da30f4595564b84e"
         )
     ]
